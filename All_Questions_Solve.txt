@@ -1,0 +1,42 @@
+
+1- Programming :-
+
+    • Q1: Write a function repeatLetters() that takes a word and a number.
+        - Answer in "programming_repeatLetter.py" file
+    • Q2: In programming, what is the part of the code that stores multiple values in an ordered list called?
+        - Answer is : Array
+
+2- HTTP & Network :- 
+
+    "You open Google Chrome → type google.com → press Enter → the website loads."
+
+    • Q1: Identify :
+        1- Who is the client?
+            Answer : The client is my device(Phone or Computer) that i am browsing from it.
+        2- Who is the server?
+            Answer : The server is google's server that receive my requests then response.
+        3- Who is the end-user?
+            Answer : In this case; I'm the end-user (The one Who use the device (client) to browsing on google chrome).
+
+    • Q2: Mention :
+        1- The HTTP method used in this case.
+            Answer : In this case the HTTP method is (GET)
+        2- A suitable HTTP status code.
+            Answer : status code is 200 (success or OK) 
+
+3- Databases :
+
+    (Database Name : Persons)
+
+    | id | name | city | age|
+    |----|------|------|----|
+    | 1  | Ali  | Cairo| 19 |
+    | 2  | Sara | Giza | 21 |
+    | 3  | Omar | Alex | 22 |
+
+    • Q1: Write an SQL query to select the name and city of users whose age is greater than 20.
+
+    Answer : -
+    
+    SELECT name, city FROM Persons 
+    WHERE age>20
