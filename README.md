@@ -20,4 +20,4 @@ python programming_repeatLetter.py
 ---
 
 **Notes:**  
--All Answers in `All_Questions_Solve.txt` are organized by section for easy reading.
+- All Answers in `All_Questions_Solve.txt` are organized by section for easy reading.
